@@ -1,0 +1,9 @@
+| Action | Owner | Deadline |
+|---|---|---|
+| Send the client a firm proposal: 1,500 lamps for the launch and 300 additional lamps one week after the launch. Arrange a call with Helena. | Project Manager (You) | Within the next few days, before confirming the quantity |
+| Confirm the exact number of glass globes required with Aiko. | Project Manager (You) | Within 4 days |
+| Send the matt brass renders to Bazar Betelgeuse. | Sofia Reyes | In 3 days |
+| Produce the 3 matt brass prototypes. | Thomas Petit | In 9 days |
+| Deliver the 1,500 glass globes to the Light City site. | Kofi Mensah / Santraginus Glass | In 3 weeks |
+| Send Marek a short AUBE project status update, including the schedule, risks and proposed solution. | Project Manager (You) | Before the management committee meeting in 2 days |
+| Prepare the updated packaging files with Bazar Betelgeuse's new logo and send them for Helena's approval before printing. | Sofia Reyes | Proposed deadline: within 7 days, allowing time for approval before the logo change in 10 days |
